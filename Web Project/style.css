@@ -6,7 +6,7 @@
   --surface: #ffffff;
   --text: #1e293b;
   --muted: #475569;
-  --border: #e2e8f0;
+  --border: #e2e8f2;
 }
 
 * {
@@ -345,7 +345,7 @@ img {
 .pre-reg-open {
   background-color: #163a5f;
   color: #ffffff;
-  border-color: #163a5f;
+  border-color: #163a50;
 }
 .gallery-slideshow {
   position: relative;
